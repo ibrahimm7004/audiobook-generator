@@ -1,0 +1,13 @@
+streamlit
+elevenlabs
+pydub
+python-docx
+PyPDF2
+python-dotenv
+ffmpeg-python
+nltk
+boto3
+tenacity
+pydantic
+psutil
+openai

@@ -1,0 +1,55 @@
+{
+  "vocal_expressions": {
+    "laughs": "[laughs]",
+    "giggles": "[giggles]",
+    "snorts": "[snorts]"
+  },
+  "speech_styles": {
+    "whispers": "[whispers]",
+    "sighs": "[sighs]",
+    "crying": "[crying]"
+  },
+  "emotions": {
+    "sarcastic": "[sarcastic]",
+    "curious": "[curious]",
+    "excited": "[excited]",
+    "confident": "[confident]",
+    "teasing": "[teasing]",
+    "flirty": "[flirty]",
+    "cold": "[cold]",
+    "calm": "[calm]",
+    "breathy": "[breathy]"
+  },
+  "core_emotions": {
+    "soft": "[soft]",
+    "dominant": "[dominant]",
+    "angry": "[angry]",
+    "scared": "[scared]",
+    "breathless": "[breathless]",
+    "moaning": "[moaning]",
+    "whimpering": "[whimpering]",
+    "panting": "[panting]",
+    "shaky": "[shaky]",
+    "happy": "[happy]"
+  },
+  "extended_emotions": {
+    "furious": "[furious]",
+    "pleading": "[pleading]",
+    "aroused": "[aroused]",
+    "commanding": "[commanding]",
+    "embarrassed": "[embarrassed]",
+    "ecstatic": "[ecstatic]",
+    "groaning": "[groaning]",
+    "begging": "[begging]",
+    "sad": "[sad]",
+    "romantic": "[romantic]",
+    "jealous": "[jealous]",
+    "tipsy": "[tipsy]",
+    "drunk": "[drunk]",
+    "ashamed": "[ashamed]",
+    "innocent": "[innocent]",
+    "playful": "[playful]",
+    "aggressive": "[aggressive]"
+  }
+}
+ 
